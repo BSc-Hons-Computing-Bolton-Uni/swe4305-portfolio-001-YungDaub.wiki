@@ -1,4 +1,4 @@
-Welcome to the initial home page
+Welcome to the initial home page!
 
 
 [Weekly Programming Tasks](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-YungDaub/wiki/Weekly-Programming-tasks)
