@@ -5,4 +5,4 @@ streaming service such as Spotify or Apple Music. You should code a basic applic
 a list of song objects. Each song object should be able to store the artist’s name, the song title, and the
 current number of times the song has been played.
 
-### Project A - 
+### Project A - Playlist
