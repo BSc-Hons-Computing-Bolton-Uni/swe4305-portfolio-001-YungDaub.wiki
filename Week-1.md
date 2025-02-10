@@ -1,9 +1,10 @@
 # Task 1 
 Code
 
-<img width="364" alt="Screenshot 2025-02-10 at 09 38 51" src="https://github.com/user-attachments/assets/439c714f-f9e6-4ed7-9e9c-ab562b9c0d4b" />
 
 <img width="426" alt="Screenshot 2025-02-10 at 09 44 21" src="https://github.com/user-attachments/assets/64609c67-558d-4643-bce0-9f7b1e9cbcab" />
+
+<img width="465" alt="Screenshot 2025-02-10 at 10 26 04" src="https://github.com/user-attachments/assets/ca15205d-62df-4643-a2ea-f5c221cc509b" />
 
 
 When running 
@@ -73,5 +74,6 @@ Code
 
 When running 
 
-<img width="223" alt="Screenshot 2025-02-10 at 10 10 18" src="https://github.com/user-attachments/assets/ab4e9cf7-996d-477a-97bb-1b2ab576b401" />
+<img width="249" alt="Screenshot 2025-02-10 at 10 26 36" src="https://github.com/user-attachments/assets/eb50df27-a81e-4740-ae8e-649434cc5aa3" />
+
 
