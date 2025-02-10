@@ -1,10 +1,11 @@
 # Task 1 
 Code
 
+<img width="364" alt="Screenshot 2025-02-10 at 09 38 51" src="https://github.com/user-attachments/assets/24ba41af-e42a-43a9-a1a7-4b302cb17145" />
+
 
 <img width="426" alt="Screenshot 2025-02-10 at 09 44 21" src="https://github.com/user-attachments/assets/64609c67-558d-4643-bce0-9f7b1e9cbcab" />
 
-<img width="465" alt="Screenshot 2025-02-10 at 10 26 04" src="https://github.com/user-attachments/assets/ca15205d-62df-4643-a2ea-f5c221cc509b" />
 
 
 When running 
