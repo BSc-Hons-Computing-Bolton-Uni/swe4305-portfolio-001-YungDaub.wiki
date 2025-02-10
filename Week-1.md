@@ -1,4 +1,6 @@
-# Task 1 
+# Task 1 - Within the Main.java file, add a line of code within the main method that will output the text "Hello
+World!" to the screen. Compile and execute the program to check that it works as required.Then push to the GitHub repository
+
 Code
 
 <img width="364" alt="Screenshot 2025-02-10 at 09 38 51" src="https://github.com/user-attachments/assets/24ba41af-e42a-43a9-a1a7-4b302cb17145" />
@@ -13,7 +15,9 @@ When running
 <img width="1301" alt="Screenshot 2025-02-10 at 09 39 10" src="https://github.com/user-attachments/assets/7cb80a68-2fab-44f6-8229-c871e768337e" />
 
 
-Task 2 
+Task 2 - Now amend Main.java to enable the program to enter a user's name and store in a variable.
+Change the output of "Hello World!" so that the program outputs a personal greeting to the name
+entered 
 
 Code
 <img width="525" alt="Screenshot 2025-02-10 at 09 43 59" src="https://github.com/user-attachments/assets/c87000c0-09ee-4782-b5d4-5334e9c8621e" />
@@ -24,7 +28,8 @@ When running
 
 <img width="162" alt="Screenshot 2025-02-10 at 09 43 03" src="https://github.com/user-attachments/assets/0c1510be-e7d2-4a84-bf52-6ea1709eed26" />
 
-Task 3 
+Task 3 - Design a program that asks the user to enter values for the length and height of a rectangle and
+then outputs the perimeter and area of the rectangle to the screen.
 
 Code
 
@@ -39,7 +44,8 @@ When running
 
 <img width="315" alt="Screenshot 2025-02-10 at 09 48 43" src="https://github.com/user-attachments/assets/c4c6e5c8-3d63-4e3b-a47d-2d0a84e159fd" />
 
-Task 4 
+Task 4 - Write a program that calculates and displays the average of two numbers entered. Check this
+program works for whole and decimal values.
 
 Code
 
@@ -52,7 +58,8 @@ When running
 
 <img width="309" alt="Screenshot 2025-02-10 at 09 59 27" src="https://github.com/user-attachments/assets/fc9f67e8-4a5c-4fb1-a7b4-5edf84b910b8" />
 
-Task 5
+Task 5 - Write a program that allows the user to enter two integer values. The program should then output
+the original order they were entered, then output the values in reverse order (swapped).
 
 Code
 
@@ -64,7 +71,8 @@ When running
 
 <img width="223" alt="Screenshot 2025-02-10 at 10 10 18" src="https://github.com/user-attachments/assets/b50c9c25-164b-49d8-b1b6-fdf606a3d2cd" />
 
-Task 6
+Task 6 - Design a program that allows a user to type in their age. The program should then work out which
+year they were born and output this to the screen.
 
 Code
 
@@ -78,7 +86,9 @@ When running
 
 <img width="249" alt="Screenshot 2025-02-10 at 10 26 36" src="https://github.com/user-attachments/assets/eb50df27-a81e-4740-ae8e-649434cc5aa3" />
 
-Task 7
+Task 7 - Now modify your solution to question 6, and instead ask the user to type in their date of birth. The
+program should then calculate how many days old they are (from today's date). Consider how you
+will store the components of the users date of birth (DOB) - which consists of day, month and year.
 
 Code 
 
@@ -91,7 +101,8 @@ When Running
 <img width="336" alt="Screenshot 2025-02-10 at 10 33 16" src="https://github.com/user-attachments/assets/d5483e80-0be3-4473-b4aa-34f8620ee37c" />
 
 
-Task 8 
+Task 8 - Write a program that will convert the number of feet entered to miles. Note: there are 5280 feet to
+1 mile.
 
 Code
 
