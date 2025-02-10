@@ -71,7 +71,8 @@ Code
 <img width="727" alt="Screenshot 2025-02-10 at 10 18 41" src="https://github.com/user-attachments/assets/0a022d50-7b26-4bb1-a809-c18b20c8877d" />
 
 
-<img width="714" alt="Screenshot 2025-02-10 at 10 11 45" src="https://github.com/user-attachments/assets/dce96259-dac5-44c9-8c79-635778a87107" />
+<img width="465" alt="Screenshot 2025-02-10 at 10 26 04" src="https://github.com/user-attachments/assets/66c5cb2f-f1c6-4714-a1b1-17095589dbc7" />
+
 
 When running 
 
