@@ -37,3 +37,27 @@ When running
 
 <img width="315" alt="Screenshot 2025-02-10 at 09 48 43" src="https://github.com/user-attachments/assets/c4c6e5c8-3d63-4e3b-a47d-2d0a84e159fd" />
 
+Task 4 
+
+Code
+
+<img width="730" alt="Screenshot 2025-02-10 at 09 57 09" src="https://github.com/user-attachments/assets/91baa8ae-b5ba-44fd-b05d-d510326f5246" />
+
+<img width="592" alt="Screenshot 2025-02-10 at 10 04 31" src="https://github.com/user-attachments/assets/88e206ae-5636-4595-9c77-9e6f2b0d5aa0" />
+
+
+When running 
+
+<img width="309" alt="Screenshot 2025-02-10 at 09 59 27" src="https://github.com/user-attachments/assets/fc9f67e8-4a5c-4fb1-a7b4-5edf84b910b8" />
+
+Task 5
+
+Code
+
+<img width="659" alt="Screenshot 2025-02-10 at 10 09 40" src="https://github.com/user-attachments/assets/33e79c56-93ee-447d-b6f6-87f65d3993b9" />
+
+<img width="714" alt="Screenshot 2025-02-10 at 10 11 45" src="https://github.com/user-attachments/assets/5ee196ec-d72e-4574-9f03-0a1bf7c0f08c" />
+
+When running
+
+<img width="223" alt="Screenshot 2025-02-10 at 10 10 18" src="https://github.com/user-attachments/assets/b50c9c25-164b-49d8-b1b6-fdf606a3d2cd" />
