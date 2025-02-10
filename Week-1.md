@@ -22,3 +22,16 @@ When running
 
 <img width="162" alt="Screenshot 2025-02-10 at 09 43 03" src="https://github.com/user-attachments/assets/0c1510be-e7d2-4a84-bf52-6ea1709eed26" />
 
+Task 3 
+Code
+
+<img width="684" alt="Screenshot 2025-02-10 at 09 50 22" src="https://github.com/user-attachments/assets/37045e62-1896-42ed-8fce-75f668d87865" />
+
+<img width="692" alt="Screenshot 2025-02-10 at 09 51 22" src="https://github.com/user-attachments/assets/80fab928-b0e3-4bd8-929e-f759fd683fc9" />
+
+<img width="583" alt="Screenshot 2025-02-10 at 09 51 42" src="https://github.com/user-attachments/assets/8494d5e4-1f61-419e-80ad-213abe0a3ef6" />
+
+
+When running
+<img width="315" alt="Screenshot 2025-02-10 at 09 48 43" src="https://github.com/user-attachments/assets/c4c6e5c8-3d63-4e3b-a47d-2d0a84e159fd" />
+
