@@ -114,5 +114,22 @@ When Running
 
 <img width="535" alt="Screenshot 2025-02-10 at 10 41 33" src="https://github.com/user-attachments/assets/d4fb76ce-bd3f-4bea-9281-b44760a08a39" />
 
+Task 9 - Write a program that will calculate how much interest will be paid on money invested in a savings
+account. The fixed interest rate is 1%. The user should enter the deposit amount and the program
+should display how much money the user will have after the interest is paid at the end of the year.
+
+Code 
+
+<img width="676" alt="Screenshot 2025-02-10 at 11 28 47" src="https://github.com/user-attachments/assets/44377688-5e8d-4719-b70a-c7c8c5192e37" />
+
+<img width="761" alt="Screenshot 2025-02-10 at 11 34 43" src="https://github.com/user-attachments/assets/505ca1f0-994b-46fd-8286-0ccc555c490c" />
+
+
+Code Running
+
+<img width="308" alt="Screenshot 2025-02-10 at 11 31 20" src="https://github.com/user-attachments/assets/27393a98-1c80-435d-9d5f-286a04757fb4" />
+
+<img width="284" alt="Screenshot 2025-02-10 at 11 31 42" src="https://github.com/user-attachments/assets/4db8d331-8e47-4dbc-a47e-e91d133cec68" />
+
 
 
