@@ -16,4 +16,12 @@ When Running
 Task 2 - Write a program that enables a student to enter a letter grade (A, B, C, D, E or F), then convert that
 to a university undergraduate classification (1st, 2:1, 2:2, 3rd, ordinary, fail).
 
+Code
+<img width="751" alt="Screenshot 2025-02-11 at 14 57 59" src="https://github.com/user-attachments/assets/1b74a74a-d978-4397-ac65-a4a9507f0556" />
+
+
+When running 
+
+<img width="177" alt="Screenshot 2025-02-11 at 14 59 32" src="https://github.com/user-attachments/assets/446bb5a8-f324-41ac-92dd-972e233c6fcd" />
+
 
