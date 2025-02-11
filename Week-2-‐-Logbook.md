@@ -19,9 +19,12 @@ to a university undergraduate classification (1st, 2:1, 2:2, 3rd, ordinary, fail
 Code
 <img width="751" alt="Screenshot 2025-02-11 at 14 57 59" src="https://github.com/user-attachments/assets/1b74a74a-d978-4397-ac65-a4a9507f0556" />
 
+<img width="177" alt="Screenshot 2025-02-11 at 14 59 32" src="https://github.com/user-attachments/assets/92d01126-2e6a-42d6-84c4-da561371c297" />
+
+
 
 When running 
 
-<img width="177" alt="Screenshot 2025-02-11 at 14 59 32" src="https://github.com/user-attachments/assets/446bb5a8-f324-41ac-92dd-972e233c6fcd" />
+<img width="354" alt="Screenshot 2025-02-11 at 15 00 58" src="https://github.com/user-attachments/assets/6e328a9b-97ac-4791-8fc4-6f87229dff6c" />
 
 
