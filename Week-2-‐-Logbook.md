@@ -27,7 +27,7 @@ When running
 
 <img width="354" alt="Screenshot 2025-02-11 at 15 00 58" src="https://github.com/user-attachments/assets/6e328a9b-97ac-4791-8fc4-6f87229dff6c" />
 
-Task 3
+Task 3 - Output the digits between the range of 0 to 9 using a loop.
 
 Code
 
@@ -38,6 +38,19 @@ Code
 When Running 
 
 <img width="1291" alt="Screenshot 2025-02-11 at 15 41 44" src="https://github.com/user-attachments/assets/b0e26895-a3c9-4b3c-a9b1-8625a274f15a" />
+
+Task 4 - Write a program that uses a loop to efficiently print the "seven times multiplication table". The
+output on screen should resemble the following:
+
+Code 
+
+<img width="650" alt="Screenshot 2025-02-12 at 14 51 16" src="https://github.com/user-attachments/assets/e7687584-551c-4da2-ac8b-c8060ccd32e7" />
+
+<img width="127" alt="Screenshot 2025-02-12 at 14 51 32" src="https://github.com/user-attachments/assets/583c7ae3-f497-47cf-b06a-61ca27167fed" />
+
+When running 
+
+<img width="118" alt="Screenshot 2025-02-12 at 14 51 54" src="https://github.com/user-attachments/assets/8e399d31-c8d2-48f5-b555-832e52c0cf64" />
 
 
 
