@@ -6,7 +6,7 @@
 The task was to construct logically and syntactically correct programs by utilising appropriate
 programming constructs, notations and conventions. It also expect testing and demonstrative proof of each of the tasks
 
-* Week 1 - Input/Output [Week 1 Link](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-YungDaub/tree/main/src/Logbook/Week1)
+* Week 1 - Input/Output [Week 1 Link](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-YungDaub/wiki/Week-1)
 * Week 2 - Iteration/Selection
 * Week 3 - Classes and Objects
 * Week 4 - Data structures and Collections
