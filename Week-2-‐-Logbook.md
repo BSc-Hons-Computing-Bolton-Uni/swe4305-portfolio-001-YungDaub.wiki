@@ -76,4 +76,20 @@ When running
 
 <img width="244" alt="Screenshot 2025-02-19 at 17 43 01" src="https://github.com/user-attachments/assets/e18a8f60-976e-4890-a0c8-e16906713261" />
 
+Task 7 
+
+Code
+
+<img width="528" alt="Screenshot 2025-02-19 at 18 14 57" src="https://github.com/user-attachments/assets/24944a20-5533-41e0-b887-434499a53246" />
+
+
+
+
+<img width="223" alt="Screenshot 2025-02-19 at 18 11 34" src="https://github.com/user-attachments/assets/7c58c20a-d606-46ed-baa2-cc0d21ef515f" />
+
+
+When running 
+
+<img width="218" alt="Screenshot 2025-02-19 at 18 11 56" src="https://github.com/user-attachments/assets/9082e759-e607-4a79-a79a-32b627235dcf" />
+
 
