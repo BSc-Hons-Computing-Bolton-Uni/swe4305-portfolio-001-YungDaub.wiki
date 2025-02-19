@@ -78,6 +78,20 @@ When running
 
 Task 7 
 
+Code 
+<img width="875" alt="Screenshot 2025-02-19 at 18 23 25" src="https://github.com/user-attachments/assets/c3273f1a-75e6-478a-9a96-654de990ba0f" />
+
+<img width="195" alt="Screenshot 2025-02-19 at 18 22 44" src="https://github.com/user-attachments/assets/291391f1-1e7b-4774-b9e9-d9d472565c36" />
+
+When running
+
+<img width="478" alt="Screenshot 2025-02-19 at 18 22 15" src="https://github.com/user-attachments/assets/7497104d-0e1b-4851-9702-eb84849bdcab" />
+
+
+<img width="386" alt="Screenshot 2025-02-19 at 18 21 17" src="https://github.com/user-attachments/assets/6d5d3278-beaa-4b9f-a532-641c68db33fc" />
+
+Task 8
+
 Code
 
 <img width="528" alt="Screenshot 2025-02-19 at 18 14 57" src="https://github.com/user-attachments/assets/24944a20-5533-41e0-b887-434499a53246" />
