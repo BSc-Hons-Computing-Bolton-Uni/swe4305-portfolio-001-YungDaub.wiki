@@ -1,0 +1,1 @@
+Task 1 - Declare a Student class with attributes for ID (of data type int) and name (of type String).
