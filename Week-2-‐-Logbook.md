@@ -52,7 +52,7 @@ When running
 
 <img width="118" alt="Screenshot 2025-02-12 at 14 51 54" src="https://github.com/user-attachments/assets/8e399d31-c8d2-48f5-b555-832e52c0cf64" />
 
-Task 5 Now extend the previous program to ask the user to choose which number they would like to see.
+Task 5 - Now extend the previous program to ask the user to choose which number they would like to see.
 
 Code
 
@@ -64,7 +64,9 @@ When running
 
 <img width="490" alt="Screenshot 2025-02-12 at 15 31 43" src="https://github.com/user-attachments/assets/c1101661-c8f0-40f8-9101-e577925e4d26" />
 
-Task 6
+Task 6 - Extend the previous program to include a 'do while' loop that asks the user if they want to restart
+the program (to see a different times table). If the user does not wish to continue, then the
+program should display an appropriate 'goodbye' message.
 
 Code
 
@@ -76,7 +78,8 @@ When running
 
 <img width="244" alt="Screenshot 2025-02-19 at 17 43 01" src="https://github.com/user-attachments/assets/e18a8f60-976e-4890-a0c8-e16906713261" />
 
-Task 7 
+Task 7 - Write a new program that asks the user to enter an exam mark (0-100). Write conditional
+statements to print out the grade they would achieve from this mark.
 
 Code 
 <img width="875" alt="Screenshot 2025-02-19 at 18 23 25" src="https://github.com/user-attachments/assets/c3273f1a-75e6-478a-9a96-654de990ba0f" />
@@ -90,7 +93,7 @@ When running
 
 <img width="386" alt="Screenshot 2025-02-19 at 18 21 17" src="https://github.com/user-attachments/assets/6d5d3278-beaa-4b9f-a532-641c68db33fc" />
 
-Task 8
+Task 8 - Write a program that will print only even numbers from a loop that repeats 10 times.
 
 Code
 
