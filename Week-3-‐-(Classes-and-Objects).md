@@ -31,3 +31,15 @@ When running
 
 <img width="263" alt="Screenshot 2025-02-22 at 13 46 42" src="https://github.com/user-attachments/assets/1f74caab-81ed-4836-8562-51cd98fb92d4" />
 
+Task 4- Now instantiate an object of the Student class (within main), and pass suitable values for student
+name (you could use your first name) and an ID number (could be your eight digit ID, or something
+similar) to the constructor.
+
+Code 
+
+<img width="735" alt="Screenshot 2025-02-22 at 14 08 03" src="https://github.com/user-attachments/assets/43343b6e-d3b8-46da-bb9b-26411d31480a" />
+
+
+When running 
+
+<img width="248" alt="Screenshot 2025-02-22 at 14 08 18" src="https://github.com/user-attachments/assets/05cc620a-ff47-47b5-8654-225a275fb970" />
