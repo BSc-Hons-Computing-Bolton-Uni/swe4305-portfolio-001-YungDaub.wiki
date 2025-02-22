@@ -22,4 +22,12 @@ When running
 
 <img width="263" alt="Screenshot 2025-02-22 at 13 46 42" src="https://github.com/user-attachments/assets/8741d92d-bd87-4887-8c7d-5a7b15edad4a" />
 
+Task 3 - 3. Define a print method that will output the values for these ID and name attributes.
+
+<img width="459" alt="Screenshot 2025-02-22 at 13 53 37" src="https://github.com/user-attachments/assets/5aab02ce-8f5b-4213-a8bf-578b0ecc7560" />
+
+
+When running 
+
+<img width="263" alt="Screenshot 2025-02-22 at 13 46 42" src="https://github.com/user-attachments/assets/1f74caab-81ed-4836-8562-51cd98fb92d4" />
 
