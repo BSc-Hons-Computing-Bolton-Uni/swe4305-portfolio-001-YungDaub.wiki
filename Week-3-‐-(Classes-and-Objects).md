@@ -71,6 +71,10 @@ course attributes to screen.
 
 Code 
 
+<img width="914" alt="Screenshot 2025-02-23 at 15 42 14" src="https://github.com/user-attachments/assets/081ae69d-3373-4e77-96e4-4bb12edc9863" />
+
 
 When running 
+
+<img width="351" alt="Screenshot 2025-02-23 at 15 42 36" src="https://github.com/user-attachments/assets/1c108ad7-d969-40d3-a4e6-c14a3bfe9f30" />
 
