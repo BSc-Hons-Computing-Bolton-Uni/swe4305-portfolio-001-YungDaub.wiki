@@ -44,7 +44,8 @@ When running
 
 <img width="248" alt="Screenshot 2025-02-22 at 14 08 18" src="https://github.com/user-attachments/assets/05cc620a-ff47-47b5-8654-225a275fb970" />
 
-Task 5
+Task 5 - Test that these values have been passed and assigned correctly by calling the print method on your
+student object.
 
 Code
 
@@ -54,4 +55,22 @@ Code
 When Running 
 
 <img width="243" alt="Screenshot 2025-02-23 at 15 21 53" src="https://github.com/user-attachments/assets/2ea7ebef-4c53-4544-b627-e68d6d0aecbb" />
+
+Task 6 - Now create a Course class with attributes for the (course) code (of data type String), and name (of
+data type String).
+
+Code
+
+<img width="703" alt="Screenshot 2025-02-23 at 15 30 32" src="https://github.com/user-attachments/assets/4369dc29-fd4b-481d-b5a6-140fd08f2710" />
+
+
+
+Task 7 - Furthermore, add a constructor that allows the course code and name to be passed in and assigned
+to the corresponding attributes, and also create a print method that prints out the values of the
+course attributes to screen.
+
+Code 
+
+
+When running 
 
