@@ -78,3 +78,14 @@ When running
 
 <img width="351" alt="Screenshot 2025-02-23 at 15 42 36" src="https://github.com/user-attachments/assets/1c108ad7-d969-40d3-a4e6-c14a3bfe9f30" />
 
+Task 8 - Add an additional attribute to your Student class - just like you created an attribute (with a data
+type and a variable identified) - create an object of the class Course.
+
+Code
+<img width="518" alt="Screenshot 2025-02-25 at 12 58 07" src="https://github.com/user-attachments/assets/d9261ea8-cec8-4175-9752-759dea516970" />
+
+When running 
+
+<img width="329" alt="Screenshot 2025-02-25 at 13 00 40" src="https://github.com/user-attachments/assets/1c8e3509-ae42-49c7-a299-1ce7c4e7bcef" />
+
+
