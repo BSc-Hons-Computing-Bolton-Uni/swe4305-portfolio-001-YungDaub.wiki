@@ -6,3 +6,5 @@ a list of song objects. Each song object should be able to store the artist’s 
 current number of times the song has been played.
 
 ### Project A - Playlist
+
+[Use Case Diagram](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-YungDaub/wiki/Project-A-Use-Case-Diagram)
