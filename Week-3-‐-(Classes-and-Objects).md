@@ -88,4 +88,36 @@ When running
 
 <img width="329" alt="Screenshot 2025-02-25 at 13 00 40" src="https://github.com/user-attachments/assets/1c8e3509-ae42-49c7-a299-1ce7c4e7bcef" />
 
+Task 9 (And task 10) - Now write a method with the name 'enrol' to your Student class. This method should allow an
+object of the class Course to be passed in, and this should subsequently be assigned to the Student
+class attribute of type Course (you created in the previous step). Now modify the print method of the Student class so that it prints out the details of the course the
+student is enrolled on. Hint: can you call a method through the course attribute?
 
+
+Code 
+
+<img width="775" alt="Screenshot 2025-02-26 at 17 47 11" src="https://github.com/user-attachments/assets/72804cc1-4097-4ff1-9d2f-a5436566f76b" />
+
+When running 
+
+<img width="504" alt="Screenshot 2025-02-26 at 17 43 38" src="https://github.com/user-attachments/assets/b69c879d-2f48-4483-a084-182e785e94ab" />
+
+
+Task 11 - Test that you can instantiate the Course class (passing in values for the course you are enrolled on:
+the course name and code). Then call the 'enrol' method on the student object you created
+previously and pass in the object of course.
+
+Code
+
+<img width="740" alt="Screenshot 2025-02-26 at 17 52 27" src="https://github.com/user-attachments/assets/aaf25a15-28bd-4af6-a887-163349b3dcbd" />
+
+When running 
+
+<img width="564" alt="Screenshot 2025-02-26 at 17 52 58" src="https://github.com/user-attachments/assets/507781ee-647c-4869-8560-393e6237801e" />
+
+Task 12 - Finally, test that the student object has enrolled on the course by calling the print method on the
+student object. This should display both the student details as well as the course details.
+
+Full Final Run:
+
+<img width="1317" alt="Screenshot 2025-02-26 at 17 54 49" src="https://github.com/user-attachments/assets/236db409-f960-42e4-8e73-0d61d5e7803d" />
