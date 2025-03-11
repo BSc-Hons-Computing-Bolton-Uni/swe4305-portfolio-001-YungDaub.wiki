@@ -1,0 +1,1 @@
+1. Create classes for Product, StockList and StockDemo.
