@@ -7,3 +7,5 @@ should utilise appropriate object oriented principles (encapsulation, inheritanc
 implement data structures (e.g. arrays, lists, maps) to store student information, module details and marks.
 Consider data validation and error handling to
 ensure data integrity.
+
+[Use Case Diagram](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-YungDaub/wiki/Project-B-%E2%80%90-Student-Performance)
