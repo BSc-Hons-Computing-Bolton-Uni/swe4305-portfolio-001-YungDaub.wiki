@@ -11,4 +11,4 @@ current number of times the song has been played.
 
 [UML Diagram](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-YungDaub/wiki/Project-A-%E2%80%90-UML-Diagram)
 
-[Class Diagram ](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-YungDaub/wiki/Class-Diagram)
+[Class Diagram](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-YungDaub/wiki/Class-Diagram-%E2%80%90-Project-A)
