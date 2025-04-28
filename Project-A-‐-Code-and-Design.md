@@ -1,0 +1,1 @@
+Code and design of project A - Music Streaming App
