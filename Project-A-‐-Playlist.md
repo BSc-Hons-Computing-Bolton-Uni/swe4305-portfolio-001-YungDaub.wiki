@@ -13,4 +13,4 @@ current number of times the song has been played.
 
 [Class Diagram](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-YungDaub/wiki/Class-Diagram-%E2%80%90-Project-A)
 
-`[Project A - Code and Design ](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-YungDaub/wiki/Project-A-%E2%80%90-Code-and-Design)`
+[Project A - Code and Design](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-YungDaub/wiki/Project-A-%E2%80%90-Code-and-Design)
