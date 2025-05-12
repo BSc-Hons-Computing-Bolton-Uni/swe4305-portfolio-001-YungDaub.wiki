@@ -12,3 +12,19 @@ this refers to the object song and defines it with its attributes
 <img width="487" alt="Screenshot 2025-05-12 at 09 47 16" src="https://github.com/user-attachments/assets/45e37916-ffb2-475f-b0b8-dcdded281da6" />
 
 Here there are getters and setters for the song a play count, I did previously add one in for artists however later functions override it therefore I removed it for cleaner and more efficient code. Essentially this will take the users inputs and store them as strings/integers in the system 
+
+<img width="90" alt="Screenshot 2025-05-12 at 09 54 37" src="https://github.com/user-attachments/assets/6d986777-2377-45d3-8655-ac55b6e5401b" />
+
+the purpose of adding an override here is as mentioned it was placed in for getting the songs artists and title, it overrides the parent class to take the users input 
+
+<img width="779" alt="Screenshot 2025-05-12 at 10 03 34" src="https://github.com/user-attachments/assets/866b293c-bdad-4294-91e8-7f165a19c453" />
+
+This will return the user input to the system and store them within the system setup 
+
+<img width="635" alt="Screenshot 2025-05-12 at 10 24 53" src="https://github.com/user-attachments/assets/ff721b59-9064-4419-a8f6-4538e9086ac3" />
+
+Ive created a class called MusicApp. This contains an array which will contain the default songs which the program will be launched with, it will then allow for the user to add remove or view songs.
+
+
+
+
