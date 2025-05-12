@@ -26,5 +26,7 @@ This will return the user input to the system and store them within the system s
 Ive created a class called MusicApp. This contains an array which will contain the default songs which the program will be launched with, it will then allow for the user to add remove or view songs.
 
 
+<img width="765" alt="Screenshot 2025-05-12 at 10 32 42" src="https://github.com/user-attachments/assets/1b383cfc-a76c-4630-9d99-0af8dc2f1b0a" />
 
+Songlist.add is used to add the default songs of rhone the program launches, as it is within the array I will now just paste the song name, the artists,  and play counts (in that order) and it will store each of them, they're static therefore they won't change
 
