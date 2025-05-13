@@ -30,3 +30,9 @@ Ive created a class called MusicApp. This contains an array which will contain t
 
 Songlist.add is used to add the default songs of rhone the program launches, as it is within the array I will now just paste the song name, the artists,  and play counts (in that order) and it will store each of them, they're static therefore they won't change
 
+<img width="868" alt="Screenshot 2025-05-13 at 13 38 11" src="https://github.com/user-attachments/assets/9ac64ed7-99da-4266-93ba-f893773972ea" />
+
+this is a do while loop which will present users with all 5 menu options. It will continue to loop as long as the option selected is not 5, option 5 will exit the menu, I've chosen to use this as it is easier to navigate rather than having to go back to the main menu every time you want to navigate. There is a case statement within the do while loop linking to each of the options on the menu
+
+The each of these options will call on the corresponding functions created for each menu option. 
+
