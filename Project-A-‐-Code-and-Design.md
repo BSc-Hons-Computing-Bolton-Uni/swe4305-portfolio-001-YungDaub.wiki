@@ -65,4 +65,12 @@ The console will prompt the user to enter the songs which they want to see based
 
 then through a for loop the console will check the getter for play count will put the user input and loop through only the songs where the minimum play count is more than the stored integer.
 
+5. Exit
+
+<img width="194" alt="Screenshot 2025-05-14 at 13 24 51" src="https://github.com/user-attachments/assets/57e5b6de-52f6-4bf5-af85-1f2c111fc633" />
+
+Exit is not a function however it is the fifth option of the menu. Exit is the condition that the do while loop will look for to end the program. The line in question is in the screenshot, if the user input is read as "5" the program will end. If not it will continue to loop to allow for the user to navigate the menu
+
+Error Handling
+
 
