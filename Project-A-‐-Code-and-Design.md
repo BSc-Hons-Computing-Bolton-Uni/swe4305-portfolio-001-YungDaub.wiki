@@ -34,5 +34,35 @@ Songlist.add is used to add the default songs of rhone the program launches, as 
 
 this is a do while loop which will present users with all 5 menu options. It will continue to loop as long as the option selected is not 5, option 5 will exit the menu as it is checked and as long s the condition is not equal to 5 it won't exit.  I've chosen to use this as it is easier to navigate rather than having to go back to the main menu every time you want to navigate. There is a case statement within the do while loop linking to each of the options on the menu
 
-The each of these options will call on the corresponding functions created for each menu option. 
+The each of these options will call on the corresponding functions created for each menu option. I have done it in this format to make it easier to test each of the menu options and diagnose any problems if they arise.  
+(included further into this section)
+
+1. Add song
+<img width="420" alt="Screenshot 2025-05-13 at 13 56 14" src="https://github.com/user-attachments/assets/cb2478a7-b56d-4601-8d96-57c7bf81f4c1" />
+
+The first function defined is addSong, once this user types "1" the console will ask the user the name of the song, it will then ask the name of the artist, and the play count. When entered it will add the name, artist, and play count into the array so when it displays all the songs the users entry will be there too.
+
+2. Remove song
+<img width="502" alt="Screenshot 2025-05-13 at 14 09 17" src="https://github.com/user-attachments/assets/a2d18175-6f66-4403-87da-f058374a5a8d" />
+
+The second function is removeSong. The user will be prompted similarly to enter the name of the song they wish to remove. it uses the scanner to read the user input as a string, if no match is found then a message will be outputted to the user telling them that their song can't be found 
+
+I've used an iterator so that songs can be safely removed without actually affecting the code in the next instance that its ran. 
+
+it will loop through the song list to find a match and then output to the user that their song had been removed successfully and it will not show up next time the list of songs is viewed through the third function 
+
+
+3.listSongs
+
+<img width="521" alt="Screenshot 2025-05-13 at 14 46 38" src="https://github.com/user-attachments/assets/d6dd4e14-c357-4421-8e4a-6b5ba31c5087" />
+
+the third function will use an if else statement to validate whether there are songs in the list to display, if not the if will catch this and print "no songs in the list". Otherwise, the for loop will go through the songs displaying each one.
+
+4. listSongsOverPlays
+<img width="642" alt="Screenshot 2025-05-13 at 14 52 01" src="https://github.com/user-attachments/assets/9d374d17-36ff-41b4-8214-1441551f5d50" />
+
+The console will prompt the user to enter the songs which they want to see based on play count, when the number is entered the scanner will take the integer, the play count is stored as an integer.
+
+then through a for loop the console will check the getter for play count will put the user input and loop through only the songs where the minimum play count is more than the stored integer.
+
 
