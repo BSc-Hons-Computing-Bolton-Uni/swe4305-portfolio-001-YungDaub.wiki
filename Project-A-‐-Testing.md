@@ -1,1 +1,1 @@
-Here there will be a set of photos following a video which demonstrates the program running
+Here there will be a labelled set of photos of each function call running and being tested for errors, aswell as inputs  following a full video which demonstrates the program running start to finish for each different function
