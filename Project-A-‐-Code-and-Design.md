@@ -73,4 +73,31 @@ Exit is not a function however it is the fifth option of the menu. Exit is the c
 
 Error Handling
 
+I had to revisit sections of this code as I noticed I hadn't added correct error handling for each section and menu option. The following will be a section explaining how the program will handle inputs that are not expected or valid.
+
+Try Catch for menu inputs 
+<img width="626" alt="Screenshot 2025-05-14 at 13 34 07" src="https://github.com/user-attachments/assets/8c5b2e07-e05d-4c12-b7e4-7e7e85371280" />
+
+This try catch is placed to handle non integer inputs to the menu. Previously the error handling within this section could handle strictly integers but this try catch enables it to catch any input that isn't an integer and therefore output an error message whilst still looping the program 
+
+Try Catch for addSong() and removeSong()
+<img width="624" alt="Screenshot 2025-05-14 at 13 32 37" src="https://github.com/user-attachments/assets/bc5976b4-fdf2-4f0f-9925-b67f5981c3d3" />
+
+here the try catch will ensure the play count entered is above 0, if it is not it will output the message the play count can't be negative, I left 0 as a valid input in the off chance that a song has no plays yet. This is also featured in removeSong()
+the second part will make sure the play count it actually an integer as it can't be a string/float 
+
+Artist and Song name being left empty 
+<img width="624" alt="Screenshot 2025-05-14 at 13 51 41" src="https://github.com/user-attachments/assets/8d083461-22ae-4370-9390-0f7a41f0fa0c" />
+
+The if statement included within the loop in addSong() utilises the isEmpty command to return the message that the input cannot be left blank. As it is inside the loop it will prompt the user again to enter the name of the song/artist, I did them both in one section as it was easy to see and debug if needs be. 
+
+
+Avoiding duplication 
+<img width="565" alt="Screenshot 2025-05-14 at 14 04 55" src="https://github.com/user-attachments/assets/460e314b-d4cb-432b-99eb-75b34fc8bede" />
+
+This avoids duplication of the same song being added twice in addSong()
+
+
+
+
 
