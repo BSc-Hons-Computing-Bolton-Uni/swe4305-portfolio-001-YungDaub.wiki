@@ -92,11 +92,6 @@ Artist and Song name being left empty
 The if statement included within the loop in addSong() utilises the isEmpty command to return the message that the input cannot be left blank. As it is inside the loop it will prompt the user again to enter the name of the song/artist, I did them both in one section as it was easy to see and debug if needs be. 
 
 
-Avoiding duplication 
-<img width="565" alt="Screenshot 2025-05-14 at 14 04 55" src="https://github.com/user-attachments/assets/460e314b-d4cb-432b-99eb-75b34fc8bede" />
-
-This avoids duplication of the same song being added twice in addSong()
-
 
 
 
