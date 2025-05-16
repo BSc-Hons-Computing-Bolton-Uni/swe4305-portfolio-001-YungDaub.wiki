@@ -67,6 +67,17 @@ And now five degrees is gone from the list
 
 
 
+Removing a song with a title that doesn't exist.
+
+When the user enters a song title that doesn't exist the console will once again send them back to the menu with the message "song not found"
+
+<img width="440" alt="Screenshot 2025-05-16 at 20 44 12" src="https://github.com/user-attachments/assets/60891e3c-e450-4673-9d52-f741f8624510" />
+
+
+When the user input is empty
+
+When the user input is empty it is the same as when the add song field is left empty, it loops and tells the user it cannot be empty 
+<img width="417" alt="Screenshot 2025-05-16 at 20 47 21" src="https://github.com/user-attachments/assets/d938b269-30e6-4cbc-a9f0-b9ef1bda968c" />
 
 
 
