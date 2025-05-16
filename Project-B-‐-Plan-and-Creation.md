@@ -1,0 +1,1 @@
+For the first part of this project I just started out by making the files for the classes and the main, I did this so that the code is clean and compact and I'm able to get to anywhere I need to within the code easily, it is located next to project B
