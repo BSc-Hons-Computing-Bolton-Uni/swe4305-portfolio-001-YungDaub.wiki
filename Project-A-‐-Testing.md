@@ -99,3 +99,22 @@ a simple message is outputted when there are no songs in the list to the user.
 
 <img width="409" alt="Screenshot 2025-05-16 at 20 55 47" src="https://github.com/user-attachments/assets/899bdba7-3bf4-443b-9efa-9fbb96748626" />
 
+**Songs by play count**
+
+Testing filtering songs by their play counts.
+The main points of testing are.
+
+Correct filtering by the play count
+Error handling for negative play count entries
+
+
+The following screenshot shows what happens when a valid input is inputted. The songs which meet the criteria are displayed
+
+<img width="595" alt="Screenshot 2025-05-16 at 21 00 59" src="https://github.com/user-attachments/assets/8b1adc26-1d73-4b16-9c92-701069ec6d01" />
+
+
+When an negative number is inputted, the same error message when adding a song play count, the 
+<img width="400" alt="Screenshot 2025-05-16 at 21 02 41" src="https://github.com/user-attachments/assets/749cc235-c218-4833-9139-5307a41819f0" />
+
+
+I have tried to test all of the cases I can imagine the user may input things into the system. 
