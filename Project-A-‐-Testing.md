@@ -17,3 +17,36 @@ As we can see we are prompted to add the main 3 attributes to store into the lis
 And here at the bottom of the list we can see the song has been successfully added
 <img width="668" alt="Screenshot 2025-05-16 at 14 11 14" src="https://github.com/user-attachments/assets/88e794a0-2a3b-4bbb-adcf-e26c36b161d4" />
 
+Additionally, if we add a couple more songs to test the array list can store up to several entries, they are also correctly recorded 
+<img width="518" alt="Screenshot 2025-05-16 at 14 21 17" src="https://github.com/user-attachments/assets/80b308a6-ff5c-4416-a3cf-a16e2bc1e5fa" />
+
+
+
+If the input for Song title or Artist are left blank
+The console will not accept blank inputs and will take the user back to the beginning of the menu again if a blank input is detected in both the Song title and Artist name options
+
+<img width="389" alt="Screenshot 2025-05-16 at 14 15 59" src="https://github.com/user-attachments/assets/18faeb35-b0e1-4c1e-9a7b-f8b3bbfb7264" />
+
+<img width="393" alt="Screenshot 2025-05-16 at 14 16 28" src="https://github.com/user-attachments/assets/de3ded49-40d0-480a-82f8-7a920ee001f1" />
+
+Duplicate songs
+
+I added this to avoid a song being added twice so nows to check that it will actually check against the songs already named in the list and not allow the same song to be added twice
+
+The user is simply returned to the menu and told the song is already in the list.
+<img width="379" alt="Screenshot 2025-05-16 at 14 23 34" src="https://github.com/user-attachments/assets/7489828a-1903-4bab-991c-e10c565af07d" />
+
+If the play count value is invalid. (Negative number/ float)
+
+if a decimal (float) is entered the user will be told it is invalid and sent back to the menu where they can then enter the value correctly 
+<img width="362" alt="Screenshot 2025-05-16 at 14 24 59" src="https://github.com/user-attachments/assets/9aa37676-f75d-4d72-9adb-5d2bc89e170b" />
+
+If a negative number is entered the user will be told the value cannot be a negative number 
+<img width="267" alt="Screenshot 2025-05-16 at 14 25 31" src="https://github.com/user-attachments/assets/fe51b618-6f8b-48b0-939c-95d4a70658da" />
+
+
+
+
+
+
+
