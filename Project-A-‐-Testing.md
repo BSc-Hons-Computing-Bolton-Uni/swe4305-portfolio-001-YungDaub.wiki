@@ -9,7 +9,7 @@ the song is actually successfully added to the list
 multiple songs can be added
 the user leaving The input box blank 
 
-Adding a song to the list
+**Adding a song to the list**
 As we can see we are prompted to add the main 3 attributes to store into the list of songs, when entered the console outputs the song has been stored successfully, now to check the song is actually apparent on the list after being added as the most recent entry, I used this song as it is both strings and integers in the song title and artist name, the console can read it completely okay.
 
 <img width="387" alt="Screenshot 2025-05-16 at 14 10 53" src="https://github.com/user-attachments/assets/b16f8002-ebe0-4e55-8642-6041e79f59ec" />
@@ -43,6 +43,29 @@ if a decimal (float) is entered the user will be told it is invalid and sent bac
 
 If a negative number is entered the user will be told the value cannot be a negative number 
 <img width="267" alt="Screenshot 2025-05-16 at 14 25 31" src="https://github.com/user-attachments/assets/fe51b618-6f8b-48b0-939c-95d4a70658da" />
+
+
+**Removing Songs**
+
+To test the songs can be removed successfully the main testing points will be 
+
+Checking a song can be removed successfully
+There is error handling for if an incorrect song title is entered
+Empty input
+
+Song Removal
+
+So all we need for the song removal is the title, this is for simpler time instead of having to remember all 3 attributes, the song is sufficient to remove it from the list
+
+When the name is entered the console will check the name against the songs in the list and when a match is found it will successfully remove the song 
+
+<img width="386" alt="Screenshot 2025-05-16 at 14 33 17" src="https://github.com/user-attachments/assets/a97f9668-f8bc-4930-a5e5-eafba4571c1e" />
+
+And now five degrees is gone from the list
+
+<img width="908" alt="Screenshot 2025-05-16 at 14 40 55" src="https://github.com/user-attachments/assets/da56cb07-0652-47ed-926b-8f6174b730e7" />
+
+
 
 
 
