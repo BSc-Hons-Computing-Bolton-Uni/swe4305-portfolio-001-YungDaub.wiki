@@ -81,6 +81,21 @@ When the user input is empty it is the same as when the add song field is left e
 
 
 
+**Listing All Songs**
 
+The key testing on this function are
 
+list songs when the list has songs in it
+output message when there is no songs in the list 
+
+List songs when the list has songs in 
+as we can see there is a list which has songs in it therefore it is doing what its supposed to 
+
+<img width="692" alt="Screenshot 2025-05-16 at 20 53 05" src="https://github.com/user-attachments/assets/9a7988af-824a-427c-989b-5e982affe2d6" />
+
+When the list is empty 
+
+a simple message is outputted when there are no songs in the list to the user.
+
+<img width="409" alt="Screenshot 2025-05-16 at 20 55 47" src="https://github.com/user-attachments/assets/899bdba7-3bf4-443b-9efa-9fbb96748626" />
 
