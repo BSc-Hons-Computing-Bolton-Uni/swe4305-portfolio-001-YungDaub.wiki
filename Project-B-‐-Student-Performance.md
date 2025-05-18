@@ -13,3 +13,5 @@ ensure data integrity.
 [UML Diagram ](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-YungDaub/wiki/Project-B-%E2%80%90-UML-Diagram)
 
 [Class Diagram ](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-YungDaub/wiki/Project-B-%E2%80%90-Class-diagram)
+
+[Project B - Code and Design](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-YungDaub/wiki/Project-B-%E2%80%90-Plan-and-Creation)
