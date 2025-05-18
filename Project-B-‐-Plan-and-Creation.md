@@ -52,4 +52,11 @@ the use case in the module class above will allow for the data to be easily tran
 
 I added the toString for better usability.
 
+# **StudentPerformance**
+
+
+<img width="649" alt="Screenshot 2025-05-19 at 00 28 18" src="https://github.com/user-attachments/assets/6ce015b6-9f3d-4e42-8043-f5dae0edea43" />
+
+
+
 
