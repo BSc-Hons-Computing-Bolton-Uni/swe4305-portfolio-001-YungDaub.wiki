@@ -1,6 +1,29 @@
 For the first part of this project I just started out by making the files for the classes and the main, I did this so that the code is clean and compact and I'm able to get to anywhere I need to within the code easily, it is located next to project B
 I defined 4 classes and then the main 
 
-<img width="324" alt="Screenshot 2025-05-17 at 00 20 05" src="https://github.com/user-attachments/assets/9e6edb15-f066-4d3c-974b-4ca21e85f13c" />
+<img width="191" alt="Screenshot 2025-05-18 at 17 18 19" src="https://github.com/user-attachments/assets/62f177fb-65ba-49a4-be67-245ed68064e8" />
 
-I also did this because it makes it a lot simpler to work at any point in the code I want at basically any point I want to, it also makes it easier to start
+
+I also did this because it makes it a lot simpler to work at any point in the code I want at basically any point I want to, it also makes it easier to start.
+
+For the documentation in this coding process it will likely be laid out class by class, then followed by the main and then a compilation of the final program compiled and ran demonstrating full seamless functionality. 
+
+
+# **Student**
+
+The class I began with was the student class. The overall goal of this class is to have the program instantiate and store the user information in the system once theyre prompted to enter it by the system. 
+
+<img width="438" alt="Screenshot 2025-05-18 at 17 26 42" src="https://github.com/user-attachments/assets/028caf0d-85f1-48a8-a611-966089dc96c0" />
+
+The first thing I did was declared student as a class. I then included a simple constructor which will recognise the student by their name and their ID and store the attributes entered (ID and Name).
+
+<img width="604" alt="Screenshot 2025-05-18 at 17 33 18" src="https://github.com/user-attachments/assets/769622d3-e5d8-40bf-bbb5-d7eade64de22" />
+
+I included getters and setter methods for the students name and ID so it will return the student attributes. It also encapsulates studentID to prevent it from being changed in any way.
+
+<img width="495" alt="Screenshot 2025-05-18 at 17 40 35" src="https://github.com/user-attachments/assets/ffb1416e-7d9c-4dd4-bd75-449c81b62443" />
+
+This is followed up by another method toString() this ensures whatever the user enters it will be logged in a readable format (string)
+
+
+
