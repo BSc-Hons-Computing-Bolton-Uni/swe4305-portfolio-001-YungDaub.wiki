@@ -34,6 +34,10 @@ My student class contains
 
 <img width="222" alt="Screenshot 2025-05-18 at 17 51 49" src="https://github.com/user-attachments/assets/135f1f45-3ca9-4333-aa02-32bbab545152" />
 
-the imports here are the hashing and mapping, this is because I am going to use a map to track the module marks.
+the imports here are the hashing and mapping, this is because I am going to use a map to track the module marks. The hashing ensures the variables that are paired will match up (The marks and the module code)
+
+<img width="532" alt="Screenshot 2025-05-18 at 23 36 31" src="https://github.com/user-attachments/assets/cfa8b548-9525-47ee-a75e-e3e1d288cd9c" />
+
+
 
 
