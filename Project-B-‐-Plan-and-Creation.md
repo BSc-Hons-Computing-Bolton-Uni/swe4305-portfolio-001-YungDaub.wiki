@@ -19,11 +19,15 @@ The first thing I did was declared student as a class. I then included a simple 
 
 <img width="604" alt="Screenshot 2025-05-18 at 17 33 18" src="https://github.com/user-attachments/assets/769622d3-e5d8-40bf-bbb5-d7eade64de22" />
 
-I included getters and setter methods for the students name and ID so it will return the student attributes. It also encapsulates studentID to prevent it from being changed in any way.
+I included getters and setter methods for the students name to return and set the student name, I used just a getter for the ID as it doesn't need to be set . It also encapsulates studentID to prevent it from being changed in any way.
 
 <img width="495" alt="Screenshot 2025-05-18 at 17 40 35" src="https://github.com/user-attachments/assets/ffb1416e-7d9c-4dd4-bd75-449c81b62443" />
 
 This is followed up by another method toString() this ensures whatever the user enters it will be logged in a readable format (string)
 
+My student class contains 
+
+**Attributes : name,studentID**
+**Methods : GetStudentID(), GetName(), SetName(),ToString()**
 
 
