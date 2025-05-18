@@ -38,6 +38,12 @@ the imports here are the hashing and mapping, this is because I am going to use 
 
 <img width="532" alt="Screenshot 2025-05-18 at 23 36 31" src="https://github.com/user-attachments/assets/cfa8b548-9525-47ee-a75e-e3e1d288cd9c" />
 
+this snippet are the unique identifiers for the module code and module name.
+
+The lines for the hash command are empty in the screenshot but when the code is added to it'll then be functional to link the Student IDS to the Module marks
 
 
+<img width="484" alt="Screenshot 2025-05-18 at 23 47 39" src="https://github.com/user-attachments/assets/cd9ca339-cf31-4ec9-9169-1f39896965a7" />
+
+I added in some getters to return the marks based on the student ID
 
