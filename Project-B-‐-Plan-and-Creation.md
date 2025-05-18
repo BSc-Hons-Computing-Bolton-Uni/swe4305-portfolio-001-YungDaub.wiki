@@ -46,4 +46,10 @@ The lines for the hash command are empty in the screenshot but when the code is 
 <img width="484" alt="Screenshot 2025-05-18 at 23 47 39" src="https://github.com/user-attachments/assets/cd9ca339-cf31-4ec9-9169-1f39896965a7" />
 
 I added in some getters to return the marks based on the student ID
+the use case in the module class above will allow for the data to be easily transferred between classes.
+
+<img width="643" alt="Screenshot 2025-05-19 at 00 15 08" src="https://github.com/user-attachments/assets/4e76c057-23bb-4196-8da8-2f1bd0986125" />
+
+I added the toString for better usability.
+
 
