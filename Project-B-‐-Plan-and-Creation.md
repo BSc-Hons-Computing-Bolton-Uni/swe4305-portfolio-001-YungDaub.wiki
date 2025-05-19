@@ -74,3 +74,14 @@ getStudents() and getModules() will allow other classes to find the list of stud
 <img width="537" alt="Screenshot 2025-05-19 at 09 45 48" src="https://github.com/user-attachments/assets/4990d3bf-0d9d-45e0-821c-9c2ba8e42c88" />
 
 The two getter methods at the end of the class return the full list for students and modules
+
+# **GradeCalculator**
+
+<img width="505" alt="Screenshot 2025-05-19 at 10 23 07" src="https://github.com/user-attachments/assets/3b2b0e3c-b539-4e18-8a79-fc8febaeb41e" />
+
+This class contains logic for the calculator which is going to be used to calculate the grade based on the students module marks
+it uses if else statements to classify which marks return which grades and their classificications, this is a relatively small and simple class.
+
+The important part of this class is the error handling ensuring that there validation for every input including invalid inputs 
+
+
