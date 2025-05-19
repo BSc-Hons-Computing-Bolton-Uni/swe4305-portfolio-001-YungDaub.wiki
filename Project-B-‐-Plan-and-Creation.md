@@ -100,6 +100,19 @@ I Implemented a the menu as a driven while loop which will only be exited out wh
 There is a switch case statement for each menu option linking it back to the corresponding class.
 if anything other than numbers are entered they will be met with an invalid option
 
-
+# **addStudent()**
 <img width="436" alt="Screenshot 2025-05-19 at 11 36 09" src="https://github.com/user-attachments/assets/14c5ea2a-f655-4283-9fc6-cc677ebbab2b" />
 
+The first menu option is adding the student, I have created this as a function in main which will use scanner prompt the user to enter their student details which will then be stored in the private student class
+
+# **addModule()**
+
+<img width="413" alt="Screenshot 2025-05-19 at 13 29 03" src="https://github.com/user-attachments/assets/f475b657-75d7-4d76-bc3c-ad836ff111eb" />
+
+The code for Module is more or less the same thing but storing inside of the module class, th module name and the module code are prompted to the user and then stored to the class.
+
+# **enterMark**
+
+<img width="493" alt="Screenshot 2025-05-19 at 13 31 30" src="https://github.com/user-attachments/assets/e33eb46c-861f-484f-b841-faf123f579a6" />
+
+The enterMark() function uses the GradeCalculator class to read the users input through the scanner and uses the getter within the class to take the mark from the user. It also prompts the user for their module code so it knows which module to assign the data to. Once this is entered, the program will tell the user their mark was entered successfully.
