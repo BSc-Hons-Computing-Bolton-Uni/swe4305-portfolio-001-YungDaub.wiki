@@ -71,4 +71,6 @@ The getter methods
 getStudents() and getModules() will allow other classes to find the list of students and modules
 
 
+<img width="537" alt="Screenshot 2025-05-19 at 09 45 48" src="https://github.com/user-attachments/assets/4990d3bf-0d9d-45e0-821c-9c2ba8e42c88" />
 
+The two getter methods at the end of the class return the full list for students and modules
