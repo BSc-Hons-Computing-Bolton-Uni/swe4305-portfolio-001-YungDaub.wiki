@@ -116,3 +116,12 @@ The code for Module is more or less the same thing but storing inside of the mod
 <img width="493" alt="Screenshot 2025-05-19 at 13 31 30" src="https://github.com/user-attachments/assets/e33eb46c-861f-484f-b841-faf123f579a6" />
 
 The enterMark() function uses the GradeCalculator class to read the users input through the scanner and uses the getter within the class to take the mark from the user. It also prompts the user for their module code so it knows which module to assign the data to. Once this is entered, the program will tell the user their mark was entered successfully.
+
+# **viewGrades()**
+<img width="777" alt="Screenshot 2025-05-19 at 13 47 24" src="https://github.com/user-attachments/assets/d77af485-209a-4da8-a267-7b2f6f1c82f6" />
+
+the viewGrades() function is designed to show all of the student marks across all modules. it loops through all the students looking for the entered one. There is a nested loop to go through each module in the system. If the student has a mark stored in that module the program will proceed and print.
+
+# **viewModuleStats**
+
+this method iterates over all, collecting all the marks and calculates the mean, minimum and maximum marks, and the grade distribution. If there is no marks for the module it will output a message and skip. It adds each mark to the total
