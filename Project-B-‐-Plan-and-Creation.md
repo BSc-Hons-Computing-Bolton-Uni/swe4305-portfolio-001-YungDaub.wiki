@@ -1,3 +1,5 @@
+
+<img width="436" alt="Screenshot 2025-05-19 at 11 36 09" src="https://github.com/user-attachments/assets/6197a3c8-4731-40d6-84c0-a1e4baea77e3" />
 For the first part of this project I just started out by making the files for the classes and the main, I did this so that the code is clean and compact and I'm able to get to anywhere I need to within the code easily, it is located next to project B
 I defined 4 classes and then the main 
 
@@ -97,4 +99,7 @@ I Implemented a the menu as a driven while loop which will only be exited out wh
 
 There is a switch case statement for each menu option linking it back to the corresponding class.
 if anything other than numbers are entered they will be met with an invalid option
+
+
+<img width="436" alt="Screenshot 2025-05-19 at 11 36 09" src="https://github.com/user-attachments/assets/14c5ea2a-f655-4283-9fc6-cc677ebbab2b" />
 
