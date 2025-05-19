@@ -61,3 +61,14 @@ The StudentPerformance class is going to act as a manager for all the data
 Private List <Student> acts as a data structure for Student
 Private List <Module> acts as a data structure for Module
 
+There are methods for adding Student (addStudent)
+and modules (addModule)
+
+findStudent(String student id) will find the student based on their ID
+findModule (String moduleCode) will find modules based on their code
+
+The getter methods 
+getStudents() and getModules() will allow other classes to find the list of students and modules
+
+
+
