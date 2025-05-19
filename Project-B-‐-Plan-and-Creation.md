@@ -88,5 +88,13 @@ it will throw an error at the user that their input is not between 0-100 therefo
 
 <img width="629" alt="Screenshot 2025-05-19 at 11 19 45" src="https://github.com/user-attachments/assets/c5105b7b-df86-467b-8b5f-e3f529d652b8" />
 
+# **Main**
 
+The main class is going to have the code for the entire menu, this is the UI the user is going to see when the program is ran, the classes work behind the scenes through commands and code in the main class.
+<img width="889" alt="Screenshot 2025-05-19 at 11 21 08" src="https://github.com/user-attachments/assets/085c5c7b-dde8-4504-9226-fd2f89d812c6" />
+
+I Implemented a the menu as a driven while loop which will only be exited out when the condition of the user inputting  "6" is met. It uses scanner to take the user input to which it will call on different classes depending on which option is entered. 
+
+There is a switch case statement for each menu option linking it back to the corresponding class.
+if anything other than numbers are entered they will be met with an invalid option
 
