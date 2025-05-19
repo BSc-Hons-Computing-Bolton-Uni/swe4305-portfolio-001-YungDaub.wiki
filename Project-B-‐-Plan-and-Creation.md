@@ -82,6 +82,11 @@ The two getter methods at the end of the class return the full list for students
 This class contains logic for the calculator which is going to be used to calculate the grade based on the students module marks
 it uses if else statements to classify which marks return which grades and their classificications, this is a relatively small and simple class.
 
-The important part of this class is the error handling ensuring that there validation for every input including invalid inputs 
+The important part of this class is the error handling ensuring that there validation for every input including invalid inputs, I had to add this in afterwards as I faced a challenge when originally trying to do it as it would not work
+
+it will throw an error at the user that their input is not between 0-100 therefore an invalid mark
+
+<img width="629" alt="Screenshot 2025-05-19 at 11 19 45" src="https://github.com/user-attachments/assets/c5105b7b-df86-467b-8b5f-e3f529d652b8" />
+
 
 
