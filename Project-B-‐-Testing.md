@@ -99,15 +99,14 @@ When testing empty user input I realised that it would allow for the student ID 
  
 The same with the student name therefore I had to edit the addStudent method in the main, I added an if statement to validate this input and display an error message to the user and loop so they have another chance to enter a correct input. 
 
-
-
-
-
- ### Boundary Value Testing – `enterMark()`
-
 I did have to add some additional code into the enterMark in order to log invalid inputs, as there's quite a few ways to catch invalid inputs
 
-The quickest way to do this is to log it into a testing table
+
+# Test Table
+
+The quickest and most efficient way to do this is to log each test case into a set of testing table. Below you will find a testing table for each method or class
+
+ ### Boundary Value Testing – `enterMark()`
 
 | Test Case ID | Input Mark | Expected Outcome                          | Actual Outcome | Pass/Fail |
 |--------------|------------|-------------------------------------------|----------------|-----------|
@@ -118,10 +117,92 @@ The quickest way to do this is to log it into a testing table
 | TC05         | abc        | Rejected – "Invalid input..."            | Rejected       | Pass      |
 | TC06         | 50         | Accepted – mark recorded                 | Accepted       | Pass      |
 
+#### Student Management - `addStudent()`
+
+| Test Case ID | Input Student ID | Input Name     | Expected Outcome                  | Actual Outcome | Pass/Fail |
+|--------------|------------------|----------------|-----------------------------------|----------------|-----------|
+| TC-S1        | S001             | Alice Smith    | Student added successfully        |                |           |
+| TC-S2        | ""               | Alice Smith    | Error: Student ID cannot be empty |                |           |
+| TC-S3        | S002             | ""             | Error: Name cannot be empty       |                |           |
+| TC-S4        | S001             | Bob Jones      | Error: Duplicate ID not allowed   |                |           |
+| TC-S5        | S@#              | Alice Smith    | Error: Invalid characters in ID   |                |           |
 
 
-<img width="1037" alt="Screenshot 2025-05-20 at 02 45 39" src="https://github.com/user-attachments/assets/bc055d90-149d-4ad2-82ac-c4841e7d97bb" />
+#### Module Management - `addModule()`
 
-When studentMarks is left blank it will display solely the module/student, the marks don't need to be entered for the program to function
+| Test Case ID | Input Module Code | Input Module Name | Expected Outcome                     | Actual Outcome | Pass/Fail |
+|--------------|-------------------|-------------------|--------------------------------------|----------------|-----------|
+| TC-M1        | CS101             | Programming       | Module added successfully            |                |           |
+| TC-M2        | ""                | Programming       | Error: Module code cannot be empty   |                |           |
+| TC-M3        | CS102             | ""                | Error: Module name cannot be empty   |                |           |
+| TC-M4        | CS101             | Data Structures   | Error: Duplicate code not allowed    |                |           |
+| TC-M5        | @MOD!             | Networks          | Error: Invalid characters in code    |                |           |
+
+
+#### Entering Marks - `addOrUpdateMark()`
+
+| Test Case ID | Student ID | Module Code | Mark | Expected Outcome                                | Actual Outcome | Pass/Fail |
+|--------------|------------|-------------|------|-------------------------------------------------|----------------|-----------|
+| TC-E1        | S001       | CS101       | 85   | Mark added successfully                         |                |           |
+| TC-E2        | S999       | CS101       | 75   | Error: Student not found                        |                |           |
+| TC-E3        | S001       | MOD404      | 60   | Error: Module not found                         |                |           |
+| TC-E4        | S001       | CS101       | 101  | Error: Mark out of valid range (0-100)          |                |           |
+| TC-E5        | S001       | CS101       | -5   | Error: Negative mark not allowed                |                |           |
+| TC-E6        | S001       | CS101       | 90   | Mark updated successfully (existing overwritten)|                |           |
+
+
+#### Grade Calculation - `GradeCalculator.calculateGrade()`
+
+| Test Case ID | Input Mark | Expected Grade          | Actual Grade | Pass/Fail |
+|--------------|------------|--------------------------|---------------|-----------|
+| TC-G1        | 85         | A (First Class)          |               |           |
+| TC-G2        | 70         | A (First Class)          |               |           |
+| TC-G3        | 69         | B (Upper Second Class)   |               |           |
+| TC-G4        | 60         | B (Upper Second Class)   |               |           |
+| TC-G5        | 50         | C (Lower Second Class)   |               |           |
+| TC-G6        | 40         | D (Third Class)          |               |           |
+| TC-G7        | 39         | F (Fail)                 |               |           |
+| TC-G8        | -10        | Error/Handled gracefully |               |           |
+| TC-G9        | 101        | Error/Handled gracefully |               |           |
+
+
+#### Viewing Student Grades - `viewGrades()`
+
+| Test Case ID | Scenario Description                             | Expected Output                                           | Actual Output | Pass/Fail |
+|--------------|--------------------------------------------------|-----------------------------------------------------------|---------------|-----------|
+| TC-V1        | Student has marks for all modules                | Display all modules with grades                           |               |           |
+| TC-V2        | Student has no marks                             | Only student info, no grades                              |               |           |
+| TC-V3        | Multiple students with mixed mark data           | Each student displays only their own marks                |               |           |
+
+
+#### Module Statistics - `viewModuleStats()`
+
+| Test Case ID | Module | Marks Entered          | Expected Stats Output                              | Actual Output | Pass/Fail |
+|--------------|--------|------------------------|----------------------------------------------------|---------------|-----------|
+| TC-MS1       | CS101  | 85, 75, 65, 55, 45     | Mean = 65, Min = 45, Max = 85, all grades shown    |               |           |
+| TC-MS2       | CS102  | [none]                 | Output: "No marks entered."                        |               |           |
+| TC-MS3       | MOD404 | 100, 100, 100          | Mean = 100, Grade A = 3 (100%)                     |               |           |
+
+
+#### System Navigation and Input Handling
+
+| Test Case ID | User Input      | Expected Behavior                        | Actual Behavior | Pass/Fail |
+|--------------|-----------------|------------------------------------------|-----------------|-----------|
+| TC-N1        | 1               | Triggers "Add Student"                   |                 |           |
+| TC-N2        | 6               | Exits program                            |                 |           |
+| TC-N3        | x               | Error: Invalid menu choice               |                 |           |
+| TC-N4        | 999             | Error: Out-of-range option               |                 |           |
+
+
+#### General Input Validation
+
+| Test Case ID | Input Type         | Input Value      | Expected Behavior                      | Actual Behavior | Pass/Fail |
+|--------------|--------------------|------------------|----------------------------------------|-----------------|-----------|
+| TC-IV1       | Student ID         | "  S001  "       | Trims spaces, accepts                  |                 |           |
+| TC-IV2       | Module Code        | "cs101"          | Case-insensitive matching              |                 |           |
+| TC-IV3       | Mark Entry         | "abc"            | Error: Non-numeric input                |                 |           |
+| TC-IV4       | Name Field         | "@"              | Error: Invalid characters               |                 |           |
+
+
 
 
