@@ -7,14 +7,14 @@ current number of times the song has been played.
 
 ### Project A - Playlist
 
-[Use Case Diagram](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-YungDaub/wiki/Project-A-Use-Case-Diagram)
+[Project A - Use Case Diagram](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-YungDaub/wiki/Project-A-Use-Case-Diagram)
 
-[UML Diagram](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-YungDaub/wiki/Project-A-%E2%80%90-UML-Diagram)
+[Project A - UML Diagram](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-YungDaub/wiki/Project-A-%E2%80%90-UML-Diagram)
 
-[Class Diagram](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-YungDaub/wiki/Class-Diagram-%E2%80%90-Project-A)
+[Project A - Class Diagram](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-YungDaub/wiki/Class-Diagram-%E2%80%90-Project-A)
 
 [Project A - Code and Design](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-YungDaub/wiki/Project-A-%E2%80%90-Code-and-Design)
 
-[Testing](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-YungDaub/wiki/Project-A-%E2%80%90-Testing)
+[Project A - Testing](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-YungDaub/wiki/Project-A-%E2%80%90-Testing)
 
 [Project A- Video](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-YungDaub/wiki/Class-Diagram-%E2%80%90-Project-A)
