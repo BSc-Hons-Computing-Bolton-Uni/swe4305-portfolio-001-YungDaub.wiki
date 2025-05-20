@@ -101,9 +101,21 @@ The same with the student name therefore I had to edit the addStudent method in 
 
 
 
-# Input Validation
 
- 
+
+ ### Boundary Value Testing – `enterMark()`
+
+The quickest way to do this is to log it into a testing table
+
+| Test Case ID | Input Mark | Expected Outcome                          | Actual Outcome | Pass/Fail |
+|--------------|------------|-------------------------------------------|----------------|-----------|
+| TC01         | -1         | Rejected – "Invalid mark..."             | Rejected       | Pass      |
+| TC02         | 0          | Accepted – mark recorded                 | Accepted       | Pass      |
+| TC03         | 100        | Accepted – mark recorded                 | Accepted       | Pass      |
+| TC04         | 101        | Rejected – "Invalid mark..."             | Rejected       | Pass      |
+| TC05         | abc        | Rejected – "Invalid input..."            | Rejected       | Pass      |
+| TC06         | 50         | Accepted – mark recorded                 | Accepted       | Pass      |
+
 
 
 
