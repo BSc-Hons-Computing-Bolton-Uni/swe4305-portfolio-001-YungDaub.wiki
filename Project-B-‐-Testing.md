@@ -97,11 +97,9 @@ the 6th option will exit
 When testing empty user input I realised that it would allow for the student ID to be left blank.
 <img width="498" alt="Screenshot 2025-05-20 at 01 31 45" src="https://github.com/user-attachments/assets/4d42cd29-0cd2-402b-937d-c01531d2c664" />
  
-The same with the student name therefore I had to edit the addStudent method in the main, I added an if statement to validate this input and display an error message 
+The same with the student name therefore I had to edit the addStudent method in the main, I added an if statement to validate this input and display an error message to the user and loop so they have another chance to enter a correct input. 
 
-<img width="502" alt="Screenshot 2025-05-20 at 01 36 36" src="https://github.com/user-attachments/assets/64c71558-5fb6-40d3-becf-7681b986139c" />
 
-this is it running after the if statement is added.
 
 # Input Validation
 
