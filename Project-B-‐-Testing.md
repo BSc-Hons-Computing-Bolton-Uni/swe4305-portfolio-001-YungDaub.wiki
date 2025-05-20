@@ -120,6 +120,8 @@ The quickest way to do this is to log it into a testing table
 
 
 
+<img width="1037" alt="Screenshot 2025-05-20 at 02 45 39" src="https://github.com/user-attachments/assets/bc055d90-149d-4ad2-82ac-c4841e7d97bb" />
 
+When studentMarks is left blank it will display solely the module/student, the marks don't need to be entered for the program to function
 
 
