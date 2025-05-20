@@ -18,4 +18,6 @@ ensure data integrity.
 
 [Project B - Testing](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-YungDaub/wiki/Project-B-%E2%80%90-Testing)
 
+[Project B - Video ](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-YungDaub/wiki/Project-B-%E2%80%90-Video)
+
 
