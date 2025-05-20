@@ -16,3 +16,5 @@ current number of times the song has been played.
 [Project A - Code and Design](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-YungDaub/wiki/Project-A-%E2%80%90-Code-and-Design)
 
 [Testing](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-YungDaub/wiki/Project-A-%E2%80%90-Testing)
+
+[Practical Video](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-YungDaub/wiki/Class-Diagram-%E2%80%90-Project-A)
