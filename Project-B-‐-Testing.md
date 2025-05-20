@@ -105,6 +105,8 @@ The same with the student name therefore I had to edit the addStudent method in 
 
  ### Boundary Value Testing – `enterMark()`
 
+I did have to add some additional code into the enterMark in order to log invalid inputs, as there's quite a few ways to catch invalid inputs
+
 The quickest way to do this is to log it into a testing table
 
 | Test Case ID | Input Mark | Expected Outcome                          | Actual Outcome | Pass/Fail |
